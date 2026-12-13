@@ -169,7 +169,7 @@ window.SITE = {
       title: "AI facilitator for collaborative programming",
       description: "A VS Code extension that analyzes how a pair is collaborating and offers real-time, context-aware feedback.",
       status: "Ongoing, 2024 – present",
-      image: "",                       // TODO: screenshot of the extension
+      image: "assets/img/teaser.png",
       problem: "Pair programmers often slip into unbalanced patterns: one partner dominates the keyboard or the conversation while the other disengages. These patterns are hard to notice in the moment, and today's IDEs don't surface them.",
       approach: [
         "Designed and built a Visual Studio Code extension (JavaScript/HTML/CSS, Python, WebSockets, MongoDB) for real-time collaborative programming.",
@@ -189,7 +189,7 @@ window.SITE = {
       title: "Equity in remote pair programming",
       description: "How collaboration tools shape who participates, from my MS thesis tool Pair Equity to methods that catch inclusivity problems early.",
       status: "2023 – present",
-      image: "",                       // TODO: screenshot of Pair Equity
+      image: "assets/img/personas.png",
       problem: "Remote pair programming is common in industry and education, but collaboration platforms can amplify existing gaps. Partners of different genders and backgrounds don't always get equal opportunities to lead, speak, or contribute code.",
       approach: [
         "Designed <strong>Pair Equity</strong>, a user-centered tool for remote pair programming (MS thesis).",
@@ -208,7 +208,7 @@ window.SITE = {
       title: "LLMs in software engineering practice",
       description: "What changes in day-to-day engineering work when LLMs arrive, as seen by experienced professionals.",
       status: "Under review",
-      image: "",
+      image: "assets/img/human-AI.jpeg",
       problem: "LLM-based tools have spread through software teams faster than our understanding of what they change. Experienced engineers are well placed to see the shift because they know what the work looked like before.",
       approach: [
         "Conducted an empirical study with experienced software professionals about how LLMs have changed their practice.",
