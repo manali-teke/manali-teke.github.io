@@ -33,7 +33,7 @@ window.SITE = {
 
     // Your photo: save it as assets/img/profile.jpg (portrait, ~800×1000), then:
     // photo: "assets/img/profile.jpg",
-    photo: "",                         // TODO
+    photo: "assets/img/profile.png",                         // TODO
     // Small text shown under the photo (office, city). "" hides it.
     photoCaption: "Raleigh, North Carolina",
 
