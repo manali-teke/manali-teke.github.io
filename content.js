@@ -46,7 +46,7 @@ window.SITE = {
     links: {
       scholar: "",                     // TODO: Google Scholar URL
       linkedin: "https://www.linkedin.com/in/manali-teke",
-      github: "",                      // TODO: "https://github.com/your-username"
+      github: "https://github.com/manali-teke",                      // TODO: "https://github.com/your-username"
       orcid: "",                       // TODO: "https://orcid.org/0000-..."
       bluesky: "",
       twitter: ""
