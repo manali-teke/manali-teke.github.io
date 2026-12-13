@@ -76,6 +76,33 @@
     (has(P.cv) ? '<a href="' + esc(P.cv) + '" target="_blank" rel="noopener">cv</a>' : "") +
     "</div></div></nav>";
 
+  /* ---------------- theme (auto / light / dark) ---------------- */
+  var THEMES = [["auto", "fa-solid fa-circle-half-stroke", "Auto"], ["light", "fa-solid fa-sun", "Light"], ["dark", "fa-solid fa-moon", "Dark"]];
+
+  function storedTheme() {
+    var t = null;
+    try { t = localStorage.getItem("theme"); } catch (e) {}
+    return t === "light" || t === "dark" ? t : "auto";
+  }
+  function setTheme(t) {
+    if (t === "light" || t === "dark") {
+      document.documentElement.setAttribute("data-theme", t);
+      try { localStorage.setItem("theme", t); } catch (e) {}
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+      try { localStorage.removeItem("theme"); } catch (e) {}
+    }
+    markTheme();
+  }
+  function markTheme() {
+    var cur = storedTheme();
+    document.querySelectorAll("[data-theme-set]").forEach(function (b) {
+      var on = b.getAttribute("data-theme-set") === cur;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+
   /* ---------------- footer / contact ---------------- */
   (function () {
     var C = S.contact || {};
@@ -87,7 +114,13 @@
       (has(C.note) ? '<p class="contact-note">' + C.note + "</p>" : "") +
       '<p class="copyright">© Copyright ' + new Date().getFullYear() + " " + esc(fullName) +
       (has(SET.lastUpdated) ? ". Last updated " + esc(SET.lastUpdated) + "." : ".") + "</p>" +
+      '<div class="theme-switch" role="group" aria-label="Color theme">' +
+      THEMES.map(function (t) {
+        return '<button type="button" class="btn theme-btn" data-theme-set="' + t[0] + '">' +
+          '<i class="' + t[1] + '" aria-hidden="true"></i> ' + t[2] + "</button>";
+      }).join("") + "</div>" +
       "</div>";
+    markTheme();
   })();
 
   /* ---------------- publication entry (al-folio style) ---------------- */
@@ -261,6 +294,7 @@
   document.addEventListener("click", function (e) {
     var t = e.target.closest("button");
     if (!t) return;
+    if (t.hasAttribute("data-theme-set")) { setTheme(t.getAttribute("data-theme-set")); return; }
     if (t.hasAttribute("data-toggle-news")) {
       var open = t.getAttribute("aria-expanded") === "true";
       document.querySelectorAll(".news .extra").forEach(function (r) { r.hidden = open; });
