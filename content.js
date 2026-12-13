@@ -76,7 +76,7 @@ window.SITE = {
     { date: "2026", text: "<em>RemoteCollabEval for Inclusive Remote Pair Programming</em> is under review at <strong>ICSE 2027</strong> (SEIS track)." },
     { date: "2026", text: "Our study of how LLMs are reshaping software engineering practice is under review at <strong>ACM TOSEM</strong>." },
     { date: "2026", text: "Two papers published at <strong>HCI International 2026</strong> on gender and equitable participation in remote collaboration." },
-    { date: "2026", text: "Selected as a <strong>DAAD RISE Professional</strong> fellow." },
+    { date: "2026", text: "Selected as a <strong>DAAD RISE Professional</strong> fellow. <a href=\"https://www.daad.de/rise/en/rise-professional/about-the-program/reports/\" target=\"_blank\" rel=\"noopener\">Featured on DAAD website</a> &middot; <a href=\"https://csc.ncsu.edu/2026/10/manali-tekes-internship-abroad/\" target=\"_blank\" rel=\"noopener\">Featured on CSC News</a>." },
     { date: "2025", text: "Won <strong>Best Use of MongoDB</strong> at HackNC State 2025." },
     { date: "Aug 2025", text: "Began my PhD in Computer Science at NC State." },
     { date: "Jul 2025", text: "Defended my MS thesis, <em>Pair Equity: A User-Centered Tool for Remote Pair Programming Collaborations</em>." },
