@@ -108,17 +108,17 @@
     var C = S.contact || {};
     document.getElementById("site-footer").innerHTML =
       '<div class="container footer-inner">' +
+      '<div class="footer-contact">' +
+      (has(C.note) ? '<span class="contact-note">' + C.note + "</span>" : "") +
       socialIcons() +
-      '<p class="contact-line">' + (has(P.email) ? link("mailto:" + P.email, esc(P.email)) : "") +
-      (has(C.office) ? "<br>" + C.office : "") + "</p>" +
-      (has(C.note) ? '<p class="contact-note">' + C.note + "</p>" : "") +
-      '<p class="copyright">© Copyright ' + new Date().getFullYear() + " " + esc(fullName) +
-      (has(SET.lastUpdated) ? ". Last updated " + esc(SET.lastUpdated) + "." : ".") + "</p>" +
+      (has(C.office) ? '<span class="contact-note">' + C.office + "</span>" : "") + "</div>" +
       '<div class="theme-switch" role="group" aria-label="Color theme">' +
       THEMES.map(function (t) {
         return '<button type="button" class="btn theme-btn" data-theme-set="' + t[0] + '">' +
           '<i class="' + t[1] + '" aria-hidden="true"></i> ' + t[2] + "</button>";
       }).join("") + "</div>" +
+      '<p class="copyright">© Copyright ' + new Date().getFullYear() + " " + esc(fullName) +
+      (has(SET.lastUpdated) ? ". Last updated " + esc(SET.lastUpdated) + "." : ".") + "</p>" +
       "</div>";
     markTheme();
   })();

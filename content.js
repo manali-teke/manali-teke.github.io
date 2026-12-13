@@ -35,7 +35,7 @@ window.SITE = {
     // photo: "assets/img/profile.jpg",
     photo: "assets/img/profile.png",                         // TODO
     // Small text shown under the photo (office, city). "" hides it.
-    photoCaption: "Raleigh, North Carolina",
+    photoCaption: "<a href=\"mailto:mkteke@ncsu.edu\">mkteke@ncsu.edu</a>",
 
     authorNames: ["M. K. Teke"],       // your name in author lists (shown in bold)
 
@@ -73,10 +73,10 @@ window.SITE = {
     { date: "Dec 2026", text: "Awarded Spring'27 Mentored Teaching Fellowship by College of Engineering." },
     { date: "Sep 2026", text: "Started serving as UGSA Representative for the CSC Graduate Student Association." },
     { date: "Aug 2026", text: "Wrapped up my summer at the <strong>German Aerospace Center (DLR)</strong> in Braunschweig, where I built a Web API for orchestrating digital twin simulations." },
+    { date: "2026", text: "Selected as a <strong>DAAD RISE Professional</strong> fellow. <a href=\"https://www.daad.de/rise/en/rise-professional/about-the-program/reports/\" target=\"_blank\" rel=\"noopener\">Featured on DAAD website</a> &middot; <a href=\"https://csc.ncsu.edu/2026/10/manali-tekes-internship-abroad/\" target=\"_blank\" rel=\"noopener\">Featured on CSC News</a>." },
     { date: "2026", text: "<em>RemoteCollabEval for Inclusive Remote Pair Programming</em> is under review at <strong>ICSE 2027</strong> (SEIS track)." },
     { date: "2026", text: "Our study of how LLMs are reshaping software engineering practice is under review at <strong>ACM TOSEM</strong>." },
     { date: "2026", text: "Two papers published at <strong>HCI International 2026</strong> on gender and equitable participation in remote collaboration." },
-    { date: "2026", text: "Selected as a <strong>DAAD RISE Professional</strong> fellow. <a href=\"https://www.daad.de/rise/en/rise-professional/about-the-program/reports/\" target=\"_blank\" rel=\"noopener\">Featured on DAAD website</a> &middot; <a href=\"https://csc.ncsu.edu/2026/10/manali-tekes-internship-abroad/\" target=\"_blank\" rel=\"noopener\">Featured on CSC News</a>." },
     { date: "2025", text: "Won <strong>Best Use of MongoDB</strong> at HackNC State 2025." },
     { date: "Aug 2025", text: "Began my PhD in Computer Science at NC State." },
     { date: "Jul 2025", text: "Defended my MS thesis, <em>Pair Equity: A User-Centered Tool for Remote Pair Programming Collaborations</em>." },

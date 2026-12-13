@@ -69,7 +69,9 @@
 
 * { box-sizing: border-box; }
 html { scroll-padding-top: 80px; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; min-height: 100vh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; }
+body > #site-footer { flex-shrink: 0; }
 .container { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
 a { color: var(--theme); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -183,14 +185,15 @@ h2.year:first-child { margin-top: 0; }
 .card-ph { width: 100%; aspect-ratio: 16 / 7; border: 0; border-bottom: 2px dashed var(--dash); border-radius: 0; }
 
 /* ---------- footer / contact ---------- */
-#site-footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 32px 0 28px; text-align: center; }
-.social { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; font-size: 1.15rem; }
+#site-footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 22px 0 20px; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 20px; }
+.footer-contact { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
+.social { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; font-size: 1.15rem; }
 .social a { color: var(--text); }
 .social a:hover { color: var(--theme); text-decoration: none; }
-.contact-line { margin: 14px 0 2px; }
 .contact-note { color: var(--muted); font-size: .9rem; margin: 0; }
-.copyright { color: var(--grey); font-size: .8rem; margin: 18px 0 0; }
-.theme-switch { display: flex; justify-content: center; gap: 6px; margin-top: 14px; }
+.copyright { color: var(--grey); font-size: .8rem; margin: 0; flex-basis: 100%; }
+.theme-switch { display: flex; gap: 6px; margin-left: auto; }
 .theme-btn.active { color: var(--theme); border-color: var(--theme); background: var(--theme-soft); }
 .theme-btn i { font-size: .9em; }
 
@@ -206,6 +209,8 @@ h2.year:first-child { margin-top: 0; }
   .pub { grid-template-columns: 1fr; gap: 6px; }
     .projects { grid-template-columns: 1fr; }
   .entries > li,   .news th { width: 82px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+  .theme-switch { margin-left: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
