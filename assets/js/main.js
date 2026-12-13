@@ -152,15 +152,15 @@
     var html = pageTitle("publications", "Peer-reviewed papers and work under review, each with a short summary." +
       (has(P.links && P.links.scholar) ? " The full list is on " + link(P.links.scholar, "Google Scholar") + "." : ""));
     var groups = [];
-    var review = pubs.filter(function (p) { return p.status === "review"; });
-    var pre = pubs.filter(function (p) { return p.status === "preprint"; });
-    if (review.length) groups.push(["under review", review]);
-    if (pre.length) groups.push(["preprints", pre]);
     var years = [];
     pubs.filter(function (p) { return p.status === "published"; }).forEach(function (p) { if (years.indexOf(p.year) < 0) years.push(p.year); });
     years.sort().reverse().forEach(function (y) {
       groups.push([y, pubs.filter(function (p) { return p.status === "published" && p.year === y; })]);
     });
+    var pre = pubs.filter(function (p) { return p.status === "preprint"; });
+    var review = pubs.filter(function (p) { return p.status === "review"; });
+    if (pre.length) groups.push(["preprints", pre]);
+    if (review.length) groups.push(["under review", review]);
     html += '<div class="publications">' + groups.map(function (g) {
       return '<h2 class="year">' + esc(g[0]) + '</h2><ol class="bibliography">' + g[1].map(pubEntry).join("") + "</ol>";
     }).join("") + "</div>";
