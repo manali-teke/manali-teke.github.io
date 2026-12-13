@@ -1,0 +1,11 @@
+#!/bin/sh
+# If any of the site's own CSS/JS files are part of this commit, stamp a fresh
+# cache token into the HTML files and include that change in the same commit.
+set -e
+CHANGED=$(git diff --cached --name-only)
+case "$CHANGED" in
+  *content.js*|*assets/js/main.js*|*assets/css/style.css*)
+    ./tools/bump-cache.sh
+    git add ./*.html
+    ;;
+esac
