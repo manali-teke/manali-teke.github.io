@@ -103,6 +103,16 @@ window.SITE = {
       links: { pdf: "", preprint: "" }
     },
     {
+      id: "ai-use-discretion",
+      status: "review",
+      title: "Who Can Say No to AI? Toward Inclusive Adoption of AI Tools in Software Organizations",
+      authors: ["S. Khanmohammadi", "M. K. Teke", "S. K. Kuttal"],
+      venue: "Under review at ICSE 2026, Software Engineering for All (SE4ALL) Workshop",
+      year: "",
+      summary: "Employers increasingly encourage, track, and evaluate the use of AI coding assistants, but the benefits of these tools vary across developers, tasks, and workflows. We propose <em>AI-use discretion</em>, the freedom to use, selectively use, or decline AI, as a dimension of inclusive software engineering. A survey of 33 experienced software professionals found encouragement beyond developers' task preferences to be the most common form of steering (70%), and encouragement was positively associated with perceived delivery pressure.",
+      links: { pdf: "", preprint: "" }
+    },
+    {
       id: "inside-the-shift",
       status: "review",
       title: "Inside the Shift: How LLMs Are Reshaping Software Engineering Practice Through the Lens of Experienced Professionals",
@@ -217,7 +227,7 @@ window.SITE = {
       findings: [],
       role: "Lead author",
       tags: ["LLMs", "Empirical SE", "Interviews"],
-      papers: ["inside-the-shift"],
+      papers: ["inside-the-shift", "ai-use-discretion"],
       links: {}
     }
   ],
